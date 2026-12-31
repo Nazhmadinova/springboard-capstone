@@ -1,0 +1,16 @@
+# Dependencies (anyone can recreate them with npm install)
+node_modules/
+
+# Next.js build output
+.next/
+out/
+next-env.d.ts
+
+# Secret values such as the database connection string and JWT secret
+.env
+.env.*
+!.env.example
+
+# Logs and system files
+*.log
+.DS_Store

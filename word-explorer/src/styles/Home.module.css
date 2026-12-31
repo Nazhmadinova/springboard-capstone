@@ -1,0 +1,15 @@
+.home {
+  max-width: 640px;
+  margin: 2rem auto 0;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 3rem);
+}
+
+.intro {
+  margin: 1rem 0 2rem;
+  color: var(--color-muted);
+  font-size: 1.1rem;
+}

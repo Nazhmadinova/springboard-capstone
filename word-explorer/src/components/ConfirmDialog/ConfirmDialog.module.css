@@ -1,0 +1,44 @@
+.dialog {
+  width: min(420px, calc(100% - 2rem));
+  padding: 1.5rem;
+  border: none;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: 0 12px 40px rgb(0 0 0 / 25%);
+}
+
+.dialog::backdrop {
+  background: rgb(35 35 59 / 50%);
+}
+
+.title {
+  margin: 0;
+  font-size: 1.3rem;
+  overflow-wrap: anywhere;
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  margin-top: 1.25rem;
+}
+
+.dialog .cancel {
+  background: var(--color-surface);
+  color: var(--color-primary);
+}
+
+.dialog .cancel:hover:not(:disabled) {
+  background: var(--color-primary-soft);
+}
+
+.dialog .confirm {
+  border-color: var(--color-error);
+  background: var(--color-error);
+}
+
+.dialog .confirm:hover:not(:disabled) {
+  background: #8c1d18;
+}

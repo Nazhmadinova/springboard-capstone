@@ -1,0 +1,15 @@
+.label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.row {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.error {
+  margin: 0.5rem 0 0;
+  color: var(--color-error);
+}

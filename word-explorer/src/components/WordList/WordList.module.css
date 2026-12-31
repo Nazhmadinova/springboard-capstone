@@ -1,0 +1,25 @@
+.title {
+  margin: 1.5rem 0 0.6rem;
+  font-size: 1.15rem;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.word {
+  display: inline-block;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  background: var(--color-primary-soft);
+  text-decoration: none;
+}
+
+.word:hover {
+  text-decoration: underline;
+}
