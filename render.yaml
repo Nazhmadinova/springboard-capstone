@@ -1,0 +1,21 @@
+# Render Blueprint: tells Render how to build and run the app.
+# Docs: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: word-explorer
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 22.18.0
+      - key: DB_NAME
+        value: word-explorer-prod
+      # Render generates a random value
+      - key: JWT_SECRET
+        generateValue: true
+      # Secret: Render asks for this value in the dashboard. Never write it here.
+      - key: MONGODB_URI
+        sync: false
