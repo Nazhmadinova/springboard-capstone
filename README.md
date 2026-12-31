@@ -1,6 +1,6 @@
 # Capstone Project
 
-This repository contains my capstone project.
+This repository contains my capstone project, from the first ideas and planning to the finished app.
 
 | Folder | Description |
 | --- | --- |
