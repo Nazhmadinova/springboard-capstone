@@ -2,6 +2,8 @@
 
 A full-stack web app for exploring English words and building a personal vocabulary collection. Look up a word, hear how it sounds, follow its synonyms and rhymes, and save the words you want to remember.
 
+**Live app:** https://word-explorer-y7l4.onrender.com/ (the first visit can take about a minute while the free server wakes up)
+
 ## Features
 
 - Search for any word without an account
@@ -82,10 +84,6 @@ The integration tests use a separate database, `word-explorer-integration-test`,
 ## Deployment
 
 The app runs on [Render](https://render.com/)'s free plan, configured by [`render.yaml`](render.yaml) in the root of the repository.
-
-1. In Render, choose **New > Blueprint** and connect this repository.
-2. Enter the `MONGODB_URI` value when asked. Render generates `JWT_SECRET`, and the other settings are in `render.yaml`.
-3. In MongoDB Atlas, under **Network Access**, allow the service's outbound IP addresses (in Render: **Connect > Outbound**).
 
 The free server sleeps after 15 minutes without visitors, so the first visit after that takes about a minute to load.
 
