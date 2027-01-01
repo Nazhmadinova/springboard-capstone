@@ -1,0 +1,32 @@
+.wrapper {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+/* Takes the full row, below the Listen button */
+.form {
+  flex-basis: 100%;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.form .cancel {
+  background: var(--color-surface);
+  color: var(--color-primary);
+}
+
+.form .cancel:hover:not(:disabled) {
+  background: var(--color-primary-soft);
+}
+
+.error {
+  margin: 0.5rem 0 0;
+  color: var(--color-error);
+}
